@@ -1,6 +1,6 @@
 # What is this **HashPrice** app and how does it work?
 
-**HashPrice** is a simple iPhone/iPad/M1-Mac app to present exchange rate information about the [Provenance Blockchain](https://provenance.io)'s Utility Token "Hash".
+**HashPrice** is a free, open source, simple iPhone/iPad/M1-Mac app to present exchange rate information about the [Provenance Blockchain](https://provenance.io)'s Utility Token "Hash".
 
 ## Main Screen
 
