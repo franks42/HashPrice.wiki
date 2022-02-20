@@ -12,7 +12,8 @@ When you start the app on an iPhone, you should see a screen looking very much l
 
 <img src="https://github.com/franks42/HashPrice/raw/main/HashPrice-ScreenShots/HashPrice%20-%20Main%20Screen.png" width="300">
 
-``
+</p>
+
 * Hash Utility Token: 
   The last fetched Hash token price in USD per Hash. Note that tapping the displayed value will force an update without waiting for the polling timer.
 * Last Update: 
