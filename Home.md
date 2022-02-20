@@ -12,7 +12,6 @@ When you start the app on an iPhone, you should see a screen looking very much l
 
 <img src="https://github.com/franks42/HashPrice/raw/main/HashPrice-ScreenShots/HashPrice%20-%20Main%20Screen.png" width="300">
 
-</p>
 
 * Hash Utility Token: 
   The last fetched Hash token price in USD per Hash. Note that tapping the displayed value will force an update without waiting for the polling timer.
@@ -44,3 +43,8 @@ On the bottom row, the left "i" (information) button brings you to this wiki pag
 * Fake/random prices: 
   This is/was a debug session, but some of you may get a kick out of it to see the Hash price go up and down more frequently than in the real world... knock yourself out!
 
+
+## Issues/Bugs/Suggestions
+
+Please use the HashPrice Github-repo's "Issues" facility to communicate any problems or suggestions.
+ 
