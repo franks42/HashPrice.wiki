@@ -19,14 +19,14 @@ When you start the app on an iPhone, you should see a screen looking very much l
 
 <img src="https://raw.githubusercontent.com/franks42/HashPrice/main/HashPrice-ScreenShots/HashPrice%20-%20Config%20Screen%201.1.png" width="300">
 
-* Polling time
+* Polling time: 
   The app reaches out every "polling time" seconds to the dlob-exchange to fetch the latest pricing information. It probably doesn't make much sense to poll more often than every few minutes. Default is 300 sec (5 min).
-* Notification timer
+* Notification timer: 
   HashApp widget gets refreshed in the background when the app is not running in the foreground. The notification timer setting tells iOS not to refresh the widget more often than the indicated number of minutes. iOS determines when to refresh based on some magic formula that looks at all kinds of environmental factors. Default is 15 min.
-* Background Color
+* Background Color: 
   When you do not agree with the author's choice of beautiful background color... go ahead and change it to the color you like...
-* Hash Portfolio
+* Hash Portfolio: 
   You can specify your Hash token holding here such that you can see the value of your portfolio in real-time.
-* Fake/random prices
+* Fake/random prices: 
   This is/was a debug session, but some of you may get a kick out of it to see the Hash price go up and down more frequently than in the real world... knock yourself out!
 
