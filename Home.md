@@ -17,5 +17,5 @@ When you start the app on an iPhone, you should see a screen looking very much l
 
 ## Config Screen
 
-<img src="https://github.com/franks42/HashPrice/raw/main/HashPrice-ScreenShots/HashPrice%20-%20Config%20Screen.png" width="300">
+<img src="https://raw.githubusercontent.com/franks42/HashPrice/main/HashPrice-ScreenShots/HashPrice%20-%20Config%20Screen%201.1.png" width="300">
 
