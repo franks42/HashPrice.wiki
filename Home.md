@@ -46,5 +46,5 @@ On the bottom row, the left "i" (information) button brings you to this wiki pag
 
 ## Issues/Bugs/Suggestions
 
-Please use the HashPrice Github-repo's "Issues" facility to communicate any problems or suggestions.
+Please use the HashPrice Github-repo's "[Issues](https://github.com/franks42/HashPrice/issues)" facility to communicate any problems or suggestions.
  
