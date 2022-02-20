@@ -1,4 +1,4 @@
-# The **HashPrice** app
+# The HashPrice app
 
 **HashPrice** is a free, [open source](https://github.com/franks42/HashPrice), simple iPhone/iPad/M1-Mac app to present exchange rate information about the [Provenance Blockchain](https://provenance.io)'s Utility Token "[HASH](https://docs.provenance.io/ecosystem/financial-services-blockchain/token-economics)", which is used to stake, govern, secure, and transact on the network.
 
@@ -12,6 +12,19 @@ When you start the app on an iPhone, you should see a screen looking very much l
 
 <img src="https://github.com/franks42/HashPrice/raw/main/HashPrice-ScreenShots/HashPrice%20-%20Main%20Screen.png" width="300">
 
+
+* Hash Utility Token: 
+  The last fetched Hash token price in USD per Hash. Note that tapping the displayed value will force an update without waiting for the polling timer.
+* Last Update: 
+  The time stamp of the last update.
+* Price - 24 Hour - High/Low: 
+  Display of the highest and lowest Hash price in the last 24 hour time window.
+* Volume 24 hour: 
+  The number of tokens traded in the last 24 hour time window with the associated volume of USD.
+* Hash Portfolio: 
+  Displays the value of your Hash holdings in USD.
+
+On the bottom row, the left "i" (information) button brings you to this wiki page in your local browser, while the "config" button on the right brings up the app's config screen, which is discussed below. Lastly, tapping the "Provenance Blockchain Foundation" sentence will send you off to the foundation's webpage for more information. 
 
 
 
