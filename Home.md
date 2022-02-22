@@ -2,6 +2,8 @@
 
 **HashPrice** is a free, [open source](https://github.com/franks42/HashPrice), simple iPhone/iPad/M1-Mac app to present exchange rate information about the [Provenance Blockchain](https://provenance.io)'s Utility Token "[HASH](https://docs.provenance.io/ecosystem/financial-services-blockchain/token-economics)", which is used to stake, govern, secure, and transact on the network.
 
+You can download the [HashPrice app](https://apps.apple.com/us/app/hashprice/id1608607606) from the Apple Store.
+
 Currently, the Hash Utility Tokens are traded on the [Decentralized Limited Order Book (DLOB) exchange](https://dlob.io).
 
 Real-time information about the status of the Provenance Blockchain can be monitored through the [Provenance Blockchain Network's Explorer Dashboard](https://explorer.provenance.io/dashboard).
