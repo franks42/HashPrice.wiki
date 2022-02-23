@@ -16,7 +16,7 @@ When you start the app on an iPhone, you should see a screen looking very much l
 
 
 * Hash Utility Token: 
-  The last fetched Hash token price in USD per Hash. Note that tapping the displayed value will force an update without waiting for the polling timer.
+  Hash Utility Token: The last fetched Hash token price in USD per Hash. Simply tap the displayed value to refresh the price in real-time.
 * Last Update: 
   The time stamp of the last update.
 * Price - 24 Hour - High/Low: 
@@ -26,9 +26,7 @@ When you start the app on an iPhone, you should see a screen looking very much l
 * Hash Portfolio: 
   Displays the value of your Hash holdings in USD.
 
-On the bottom row, the left "i" (information) button brings you to this wiki page in your local browser, while the "config" button on the right brings up the app's config screen, which is discussed below. Lastly, tapping the "Provenance Blockchain Foundation" sentence will send you off to the foundation's webpage for more information. 
-
-
+In the footer of the screen, selecting the left "i" (information) button displays this wiki page in your browser, while the "config" button on the right brings up the app's config screen, (see below). Lastly, tapping the "Provenance Blockchain Foundation" will link to the foundation's webpage for more information.
 
 ## Config Screen
 
@@ -37,13 +35,13 @@ On the bottom row, the left "i" (information) button brings you to this wiki pag
 * Polling time: 
   The app reaches out every "polling time" seconds to the dlob-exchange to fetch the latest pricing information. It probably doesn't make much sense to poll more often than every few minutes. Default is 300 sec (5 min).
 * Notification timer: 
-  HashApp widget gets refreshed in the background when the app is not running in the foreground. The notification timer setting tells iOS not to refresh the widget more often than the indicated number of minutes. iOS determines when to refresh based on some magic formula that looks at all kinds of environmental factors. Default is 15 min.
+  The HashApp widget gets refreshed in the background when the app is not running in the foreground. The notification timer setting tells iOS not to refresh the widget more often than the indicated number of minutes. iOS determines when to refresh based on some magic formula that looks at all kinds of environmental factors, like battery status, iPhone version, etc. Default is 15 min.
 * Background Color: 
-  When you do not agree with the author's choice of beautiful background color... go ahead and change it to the color you like...
+  When you do not agree with the author's choice of beautiful background color... go ahead and change it to your liking.
 * Hash Portfolio: 
-  You can specify your Hash token holding here such that you can see the value of your portfolio in real-time.
+  You can specify your Hash token holdings here such that you can see the value of your portfolio in real-time.
 * Fake/random prices: 
-  This is/was a debug session, but some of you may get a kick out of it to see the Hash price go up and down more frequently than in the real world... knock yourself out!
+  This is/was a debug feature, but some of you may get a kick out of it to see the Hash price go up and down more frequently than in the real world... knock yourself out!
 
 
 ## Issues/Bugs/Suggestions
